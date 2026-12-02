@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ATLAS Barbershop — премиальный барбершоп в Бишкеке</title>
+  <meta name="description" content="ATLAS — премиальный барбершоп в Бишкеке. Мужские стрижки, fade, королевское бритьё, уход за бородой. Онлайн-запись за 30 секунд.">
+  <meta name="theme-color" content="#05070B">
+  <meta property="og:title" content="ATLAS Barbershop — Бишкек">
+  <meta property="og:description" content="Мужской стиль без компромиссов. Онлайн-запись за 30 секунд.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1200&q=80">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2305070B'/%3E%3Cpath d='M20 7 33 33H7Z' fill='none' stroke='white' stroke-width='2.4'/%3E%3Cpath d='M13 25h14' stroke='%232E6BFF' stroke-width='2.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== ИКОНКИ ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<!-- ===== ШАПКА ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="ATLAS Barbershop — на главную">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 34 34H6Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12.5 25.5h15" stroke="var(--blue)" stroke-width="2"/></svg>
+      <span class="logo__text"><b>ATLAS</b><small>barbershop · bishkek</small></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основное меню">
+      <a href="#services">Услуги и цены</a>
+      <a href="#masters">Мастера</a>
+      <a href="#works">Работы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="header__phone" data-phone-link href="tel:+996700000000"><svg class="ic"><use href="#i-phone"/></svg><span data-phone-text>+996 700 000 000</span></a>
+      <button class="btn btn--primary btn--sm" data-book>Записаться</button>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Мобильное меню -->
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <nav aria-label="Мобильное меню">
+    <a href="#services">Услуги и цены</a>
+    <a href="#masters">Мастера</a>
+    <a href="#works">Работы</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="btn btn--ghost" data-phone-link href="tel:+996700000000"><svg class="ic"><use href="#i-phone"/></svg>Позвонить</a>
+    <button class="btn btn--primary" data-book>Записаться онлайн</button>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1920&q=70&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=900&q=70&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1920&q=70&auto=format&fit=crop 1920w" sizes="100vw" alt="" fetchpriority="high">
+  </div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="eyebrow reveal"><span class="eyebrow__line"></span>Премиальный барбершоп · Бишкек</p>
+      <h1 class="hero__title reveal">Мужской стиль<br><em>без компромиссов</em></h1>
+      <p class="hero__lead reveal">Стрижки, королевское бритьё и уход за бородой от мастеров с опытом до&nbsp;10&nbsp;лет. Онлайн-запись за 30&nbsp;секунд — без звонков и&nbsp;ожидания.</p>
+      <div class="hero__cta reveal">
+        <button class="btn btn--primary btn--lg" data-book>Записаться онлайн <svg class="ic"><use href="#i-arrow"/></svg></button>
+        <a class="btn btn--ghost btn--lg" href="#services">Цены и услуги</a>
+      </div>
+      <ul class="hero__meta reveal">
+        <li><span class="status" data-status><i></i><span>Открыто</span></span></li>
+        <li><svg class="ic"><use href="#i-pin"/></svg><span data-address>пр. Чуй, 150, Бишкек</span></li>
+        <li><svg class="ic ic--blue"><use href="#i-star"/></svg>4.9 · 640 отзывов в 2ГИС</li>
+      </ul>
+    </div>
+
+    <aside class="hero__card reveal" aria-label="Ближайшие свободные окна">
+      <p class="hero__card-label">Ближайшие окна сегодня</p>
+      <div class="hero__slots" id="hero-slots"></div>
+      <button class="hero__card-link" data-book>Все даты и мастера <svg class="ic"><use href="#i-arrow"/></svg></button>
+    </aside>
+  </div>
+  <a href="#about" class="hero__scroll" aria-label="Листать вниз"><span></span></a>
+</section>
+
+<!-- Бегущая строка -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Мужская стрижка</span><i>✦</i><span>Skin fade</span><i>✦</i><span>Королевское бритьё</span><i>✦</i><span>Моделирование бороды</span><i>✦</i><span>Камуфляж седины</span><i>✦</i><span>Отец + сын</span><i>✦</i>
+    <span>Мужская стрижка</span><i>✦</i><span>Skin fade</span><i>✦</i><span>Королевское бритьё</span><i>✦</i><span>Моделирование бороды</span><i>✦</i><span>Камуфляж седины</span><i>✦</i><span>Отец + сын</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ===== О НАС ===== -->
+<section class="section about" id="about">
+  <div class="container about__grid">
+    <div class="about__media reveal">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=1100&q=80&auto=format&fit=crop" alt="Классическое барберское кресло в зале ATLAS">
+      <div class="about__badge"><b>8</b><span>лет<br>в Бишкеке</span></div>
+    </div>
+    <div class="about__content">
+      <p class="eyebrow reveal"><span class="eyebrow__line"></span>Почему ATLAS</p>
+      <h2 class="h2 reveal">Место, куда хочется <em>возвращаться</em></h2>
+      <p class="lead reveal">Мы не торопимся. Каждая стрижка начинается с консультации и заканчивается укладкой — чтобы вы уходили уверенным и знали, как повторить результат дома.</p>
+      <ul class="features">
+        <li class="reveal"><span class="features__num">01</span><div><h3>Мастера с опытом 5+ лет</h3><p>Регулярное обучение в Алматы, Стамбуле и Москве. Без стажёров на клиентах.</p></div></li>
+        <li class="reveal"><span class="features__num">02</span><div><h3>Приходите точно ко времени</h3><p>Онлайн-запись с реальными окнами. Опаздываем мы — услуга со скидкой 20%.</p></div></li>
+        <li class="reveal"><span class="features__num">03</span><div><h3>Медицинская стерильность</h3><p>Инструменты проходят обработку в сухожаровом шкафу. Одноразовые воротнички и лезвия.</p></div></li>
+        <li class="reveal"><span class="features__num">04</span><div><h3>Атмосфера</h3><p>Кофе из зерна, чай, PlayStation 5 и тишина — пока вы ждёте или просто отдыхаете.</p></div></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container stats reveal">
+    <div><b data-count="12000">0</b><span>довольных клиентов</span></div>
+    <div><b data-count="4.9" data-decimals="1">0</b><span>средний рейтинг</span></div>
+    <div><b data-count="4">0</b><span>мастера в команде</span></div>
+    <div><b data-count="30" data-suffix=" сек">0</b><span>на онлайн-запись</span></div>
+  </div>
+</section>
+
+<!-- ===== УСЛУГИ ===== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow eyebrow--dark reveal"><span class="eyebrow__line"></span>Прайс-лист</p>
+        <h2 class="h2 reveal">Услуги и <em>цены</em></h2>
+      </div>
+      <p class="section__note reveal">Цены единые для всех мастеров и указаны в сомах. Нажмите на услугу — и сразу перейдёте к записи.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Категории услуг" id="service-tabs"></div>
+    <div class="price-list" id="price-list"></div>
+  </div>
+</section>
+
+<!-- ===== МАСТЕРА ===== -->
+<section class="section masters" id="masters">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow reveal"><span class="eyebrow__line"></span>Команда</p>
+        <h2 class="h2 reveal">Наши <em>мастера</em></h2>
+      </div>
+      <p class="section__note reveal">Выберите мастера, к которому хотите попасть, — покажем его свободное время.</p>
+    </div>
+    <div class="masters__grid" id="masters-grid"></div>
+  </div>
+</section>
+
+<!-- ===== РАБОТЫ ===== -->
+<section class="section works" id="works">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow reveal"><span class="eyebrow__line"></span>Портфолио</p>
+        <h2 class="h2 reveal">Наши <em>работы</em></h2>
+      </div>
+      <a class="link-arrow reveal" data-instagram href="https://instagram.com/" target="_blank" rel="noopener">Больше в Instagram <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="gallery" id="gallery">
+      <button class="gallery__item gallery__item--tall reveal" data-full="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=1600&q=80"><img loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=75&auto=format&fit=crop" alt="Fade с чётким контуром и бородой"><span>Skin fade + борода</span></button>
+      <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=1600&q=80"><img loading="lazy" src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=800&q=75&auto=format&fit=crop" alt="Текстурная укладка"><span>Текстурная укладка</span></button>
+      <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1532710093739-9470acff878f?w=1600&q=80"><img loading="lazy" src="https://images.unsplash.com/photo-1532710093739-9470acff878f?w=800&q=75&auto=format&fit=crop" alt="Королевское бритьё с горячим полотенцем"><span>Королевское бритьё</span></button>
+      <button class="gallery__item gallery__item--tall reveal" data-full="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=1600&q=80"><img loading="lazy" src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=800&q=75&auto=format&fit=crop" alt="Моделирование бороды ножницами"><span>Моделирование бороды</span></button>
+      <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?w=1600&q=80"><img loading="lazy" src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?w=800&q=75&auto=format&fit=crop" alt="Мастер за работой"><span>Классическая стрижка</span></button>
+      <button class="gallery__item reveal" data-full="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=1600&q=80"><img loading="lazy" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=75&auto=format&fit=crop" alt="Инструменты барбера"><span>Профессиональные инструменты</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== СЕРТИФИКАТЫ / КЛУБ ===== -->
+<section class="section offers">
+  <div class="container offers__grid">
+    <article class="offer offer--blue reveal">
+      <p class="offer__tag">Подарок</p>
+      <h3>Подарочный сертификат</h3>
+      <p>Лучший подарок мужчине — от 2&nbsp;000 сом. Красивая карта или электронный сертификат в WhatsApp за 5 минут.</p>
+      <a class="btn btn--light" href="#" target="_blank" rel="noopener" data-wa-text="Здравствуйте! Хочу купить подарочный сертификат.">Заказать сертификат <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </article>
+    <article class="offer reveal">
+      <p class="offer__tag">Клуб ATLAS</p>
+      <h3>Каждая 10-я стрижка — в подарок</h3>
+      <p>Копим визиты автоматически по номеру телефона. Плюс −10% на косметику для постоянных гостей.</p>
+      <button class="btn btn--ghost" data-book>Начать копить <svg class="ic"><use href="#i-arrow"/></svg></button>
+    </article>
+  </div>
+</section>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow reveal"><span class="eyebrow__line"></span>Отзывы</p>
+        <h2 class="h2 reveal">Что говорят <em>гости</em></h2>
+      </div>
+      <div class="rating reveal">
+        <b>4.9</b>
+        <div><span class="stars" aria-label="5 из 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span><small>640 отзывов в 2ГИС и Google</small></div>
+      </div>
+    </div>
+    <div class="reviews__track">
+      <figure class="review reveal">
+        <span class="stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span>
+        <blockquote>Хожу к Азамату уже третий год. Ни разу не ждал дольше пары минут, стрижка держит форму недели три. Атмосфера — как в хорошем клубе.</blockquote>
+        <figcaption><b>Нурлан А.</b><span>2ГИС</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <span class="stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span>
+        <blockquote>Королевское бритьё — отдельное удовольствие. Горячие полотенца, хороший уход после. Записался онлайн за минуту, напомнили в WhatsApp.</blockquote>
+        <figcaption><b>Данияр К.</b><span>Google</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <span class="stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span>
+        <blockquote>Привёл сына на «Отец + сын». Мастер нашёл подход к ребёнку, оба ушли довольные. Теперь это наша семейная традиция раз в месяц.</blockquote>
+        <figcaption><b>Руслан М.</b><span>Instagram</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq" id="faq">
+  <div class="container faq__grid">
+    <div>
+      <p class="eyebrow eyebrow--dark reveal"><span class="eyebrow__line"></span>Вопросы</p>
+      <h2 class="h2 reveal">Частые <em>вопросы</em></h2>
+      <p class="lead reveal">Не нашли ответ? Напишите нам — отвечаем в WhatsApp в течение 5 минут.</p>
+      <a class="btn btn--dark reveal" data-wa-link href="#" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Написать в WhatsApp</a>
+    </div>
+    <div class="faq__list">
+      <details class="reveal" open><summary>Можно ли прийти без записи?</summary><p>Да, если у мастера есть свободное окно. Но в вечернее время и по выходным лучше записаться заранее — онлайн это займёт 30 секунд.</p></details>
+      <details class="reveal"><summary>Как отменить или перенести запись?</summary><p>Напишите нам в WhatsApp или позвоните не позднее чем за 2 часа до визита. Перенос — бесплатно.</p></details>
+      <details class="reveal"><summary>Какие способы оплаты принимаете?</summary><p>Наличные, банковские карты, Элсом, MBANK, О!Деньги и оплата по QR-коду.</p></details>
+      <details class="reveal"><summary>Стрижёте детей?</summary><p>Да, мальчиков от 4 лет. Для детей до 12 лет действует отдельная цена, а услуга «Отец + сын» — выгоднее на 15%.</p></details>
+      <details class="reveal"><summary>Есть ли парковка?</summary><p>Да, бесплатная парковка у входа для гостей барбершопа.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КОНТАКТЫ ===== -->
+<section class="section contacts" id="contacts">
+  <div class="container contacts__grid">
+    <div class="contacts__info">
+      <p class="eyebrow reveal"><span class="eyebrow__line"></span>Контакты</p>
+      <h2 class="h2 reveal">Ждём вас <em>в гости</em></h2>
+      <ul class="contacts__list">
+        <li class="reveal"><svg class="ic"><use href="#i-pin"/></svg><div><small>Адрес</small><b data-address>пр. Чуй, 150, Бишкек</b><a data-2gis href="https://2gis.kg/bishkek" target="_blank" rel="noopener">Построить маршрут в 2ГИС →</a></div></li>
+        <li class="reveal"><svg class="ic"><use href="#i-clock"/></svg><div><small>Режим работы</small><b>Ежедневно, 10:00 – 22:00</b><span class="status status--inline" data-status><i></i><span>Открыто</span></span></div></li>
+        <li class="reveal"><svg class="ic"><use href="#i-phone"/></svg><div><small>Телефон</small><a class="contacts__big" data-phone-link href="tel:+996700000000"><span data-phone-text>+996 700 000 000</span></a></div></li>
+      </ul>
+      <div class="socials reveal">
+        <a data-wa-link href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+        <a data-telegram href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ic"><use href="#i-tg"/></svg></a>
+        <a data-instagram href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
+      </div>
+    </div>
+    <div class="contacts__map reveal">
+      <iframe title="ATLAS Barbershop на карте" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=42.8765,74.6040&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta">
+  <div class="container cta__inner">
+    <h2 class="h2">Готовы к новому <em>образу?</em></h2>
+    <p>Выберите услугу, мастера и удобное время — это займёт меньше минуты.</p>
+    <button class="btn btn--light btn--lg" data-book>Записаться онлайн <svg class="ic"><use href="#i-arrow"/></svg></button>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="logo">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 34 34H6Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12.5 25.5h15" stroke="var(--blue)" stroke-width="2"/></svg>
+      <span class="logo__text"><b>ATLAS</b><small>barbershop · bishkek</small></span>
+    </a>
+    <nav class="footer__nav" aria-label="Меню в подвале">
+      <a href="#services">Услуги</a><a href="#masters">Мастера</a><a href="#works">Работы</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+    </nav>
+    <p class="footer__copy">© <span id="year"></span> ATLAS Barbershop. Все права защищены.</p>
+  </div>
+</footer>
+
+<!-- Нижняя панель на телефоне -->
+<nav class="dock" aria-label="Быстрые действия">
+  <a data-phone-link href="tel:+996700000000"><svg class="ic"><use href="#i-phone"/></svg><span>Звонок</span></a>
+  <a data-wa-link href="#" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+  <button class="dock__main" data-book><svg class="ic"><use href="#i-cal"/></svg><span>Записаться</span></button>
+</nav>
+
+<!-- ===== ОКНО ЗАПИСИ ===== -->
+<dialog class="booking" id="booking" aria-labelledby="booking-title">
+  <div class="booking__head">
+    <button class="icon-btn" id="bk-back" aria-label="Назад"><svg class="ic"><use href="#i-back"/></svg></button>
+    <div class="booking__title">
+      <p id="bk-step-label">Шаг 1 из 4</p>
+      <h2 id="booking-title">Выберите услуги</h2>
+    </div>
+    <button class="icon-btn" id="bk-close" aria-label="Закрыть"><svg class="ic"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="booking__progress"><span id="bk-progress"></span></div>
+
+  <div class="booking__body" id="bk-body">
+    <!-- Шаг 1: услуги -->
+    <div class="bk-step" data-step="1"><div id="bk-services"></div></div>
+
+    <!-- Шаг 2: мастер -->
+    <div class="bk-step" data-step="2" hidden><div class="bk-masters" id="bk-masters"></div></div>
+
+    <!-- Шаг 3: дата и время -->
+    <div class="bk-step" data-step="3" hidden>
+      <p class="bk-label">Дата</p>
+      <div class="bk-dates" id="bk-dates"></div>
+      <p class="bk-label">Время <small id="bk-tz">по Бишкеку</small></p>
+      <div class="bk-times" id="bk-times"></div>
+    </div>
+
+    <!-- Шаг 4: контакты -->
+    <div class="bk-step" data-step="4" hidden>
+      <form id="bk-form" novalidate>
+        <label class="field"><span>Ваше имя</span><input id="bk-name" name="name" autocomplete="given-name" placeholder="Например, Азамат" required></label>
+        <label class="field"><span>Телефон</span><input id="bk-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+996 (___) ___-___" required></label>
+        <label class="field"><span>Комментарий <small>— необязательно</small></span><textarea id="bk-comment" name="comment" rows="2" placeholder="Например: хочу как на фото, пришлю в WhatsApp"></textarea></label>
+        <div class="bk-summary" id="bk-summary"></div>
+      </form>
+    </div>
+
+    <!-- Готово -->
+    <div class="bk-step bk-done" data-step="5" hidden>
+      <div class="bk-done__icon"><svg class="ic"><use href="#i-check"/></svg></div>
+      <h3>Почти готово!</h3>
+      <p>Остался один шаг — отправьте заявку администратору в&nbsp;WhatsApp. Сообщение уже составлено, просто нажмите «Отправить».</p>
+      <div class="bk-summary" id="bk-summary-done"></div>
+      <a class="btn btn--primary btn--lg btn--block" id="bk-wa" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>Отправить в WhatsApp</a>
+      <button class="btn btn--ghost btn--block" id="bk-ics"><svg class="ic"><use href="#i-cal"/></svg>Добавить в календарь</button>
+    </div>
+  </div>
+
+  <div class="booking__foot" id="bk-foot">
+    <div class="booking__total"><small id="bk-total-label">Ничего не выбрано</small><b id="bk-total">0 сом</b></div>
+    <button class="btn btn--primary" id="bk-next" disabled>Далее <svg class="ic"><use href="#i-arrow"/></svg></button>
+  </div>
+</dialog>
+
+<!-- Просмотр фото -->
+<dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии">
+  <button class="icon-btn lightbox__close" data-lb="close" aria-label="Закрыть"><svg class="ic"><use href="#i-close"/></svg></button>
+  <button class="icon-btn lightbox__nav lightbox__nav--prev" data-lb="prev" aria-label="Предыдущее фото"><svg class="ic"><use href="#i-back"/></svg></button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="icon-btn lightbox__nav lightbox__nav--next" data-lb="next" aria-label="Следующее фото"><svg class="ic"><use href="#i-arrow"/></svg></button>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
